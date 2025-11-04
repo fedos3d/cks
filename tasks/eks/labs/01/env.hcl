@@ -17,7 +17,7 @@ locals {
   }
   k8_version    = "1.26.0"
   node_type     = "spot"
-  instance_type = "t3.medium"
+  instance_type = "t3.small"
   key_name      = "cks"
   ami_id        = "ami-06410fb0e71718398"
   #  ubuntu  :  20.04 LTS  ami-06410fb0e71718398     22.04 LTS  ami-00c70b245f5354c0a

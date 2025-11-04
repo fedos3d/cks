@@ -1,7 +1,7 @@
 locals {
   region                 = "eu-north-1"
   backend_region         = "eu-north-1"
-  backend_bucket         = "sre-learning-platform-state-backet"
+  backend_bucket         = "sre-learning-platform-state-backet-amongus-bongus-123-kl"
   backend_dynamodb_table = "${local.backend_bucket}-lock"
 }
 

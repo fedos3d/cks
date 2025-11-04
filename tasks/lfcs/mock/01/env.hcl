@@ -16,8 +16,8 @@ locals {
     "owner"           = "viktoruj@gmail.com"
   }
   node_type             = "spot"
-  instance_type_worker1 = "t4g.medium" #  t3.medium  - x86     t4g.medium - arm
-  instance_type_worker2 = "t4g.micro"
+  instance_type_worker1 = "t3.small" #  t3.small  - x86     t3.small - arm
+  instance_type_worker2 = "t3.small"
   key_name              = ""
   ubuntu_version        = "20.04"
   ami_id                = ""

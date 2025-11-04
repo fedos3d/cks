@@ -45,9 +45,9 @@ locals {
       type = "calico" #calico , cilium
       disable_kube_proxy="false"
     }
-  instance_type        = "t4g.medium" # m5.large | t4g.medium
-  instance_type_worker = "t4g.medium" # m5.large | t4g.medium
- spot_additional_types= [ "t4g.medium" , "t4g.large" , "t4g.xlarge" ]
+  instance_type        = "t3.small" # m5.large | t3.small
+  instance_type_worker = "t3.small" # m5.large | t3.small
+ spot_additional_types= [ "t3.small" ]
 
   all_spot_subnet      = "true"
   ubuntu_version       = "22.04"
