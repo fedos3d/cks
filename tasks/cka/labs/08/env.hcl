@@ -21,8 +21,8 @@ locals {
       type = "cilium" #calico , cilium
       disable_kube_proxy="false"
     }
-  instance_type        = "t4g.medium"
-  instance_type_worker = "t4g.small"
+  instance_type        = "t3.small"
+  instance_type_worker = "t3.small"
   key_name             = ""
   ssh_password_enable = "true" # false |  true
   access_cidrs = ["0.0.0.0/0"] #  "93.177.191.10/32"  | "0.0.0.0/0"

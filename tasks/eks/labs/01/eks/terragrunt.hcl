@@ -50,7 +50,7 @@ inputs = {
     node_group = {
 
       default = {
-        ec2_types     = ["t3.medium"]
+        ec2_types     = ["t3.small"]
         capacity_type = "SPOT"
         desired_size  = "2"
         max_size      = "2"

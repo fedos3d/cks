@@ -21,8 +21,8 @@ locals {
   k8_version           = "1.30.0"
   node_type            = "spot"
   runtime              = "containerd" # docker  , cri-o  , containerd ( need test it )
-  instance_type        = "t4g.medium"
-  instance_type_worker = "t4g.small"
+  instance_type        = "t3.small"
+  instance_type_worker = "t3.small"
   ubuntu_version       = "20.04"
   ami_id               = ""
   key_name             = ""

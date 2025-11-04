@@ -34,14 +34,14 @@ inputs = {
   cluster_name          = "k8s8"
   node_type             = local.vars.locals.node_type
   ssh_password_enable   = local.vars.locals.ssh_password_enable
-  spot_additional_types = ["t3.medium", "t3.large", "t3.xlarge"]
+  spot_additional_types = ["t3.small"]
   all_spot_subnet       = local.vars.locals.all_spot_subnet
 
   k8s_master = {
     k8_version         = local.vars.locals.k8_version
     runtime            = local.vars.locals.runtime # docker  , cri-o  , containerd ( need test it )
     runtime_script     = "template/runtime.sh"
-    instance_type      = "t3.medium"
+    instance_type      = "t3.small"
     key_name           = local.vars.locals.key_name
     ami_id             = local.vars.locals.ami_id
     ubuntu_version     = local.vars.locals.ubuntu_version
